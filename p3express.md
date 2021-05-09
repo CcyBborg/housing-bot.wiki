@@ -1,7 +1,35 @@
-## Trello Board:
+## A01 Определить спонсора
+Спонсора нет.
 
-[Доска](https://trello.com/b/N0P3BHpU)
-
-## Резюме проекта:
-
+## A02 Подготовить резюме проекта
 [Резюме](https://drive.google.com/file/d/1uxbf7D-OwRmtTHd6U4IK_858QqlEVjwu/view?usp=sharing)
+
+## A03 Определить руководителя проекта
+Менеджер проекта - Маковская Яна
+
+## A04 Развернуть рабочее пространство
+### 1. Рабочее пространство:
+[Trello доска](https://trello.com/b/N0P3BHpU)
++
+GitHub Wiki
++
+Чат Вконтакте
+
+### 2. Основные документы:
+[Резюме](https://drive.google.com/file/d/1uxbf7D-OwRmtTHd6U4IK_858QqlEVjwu/view?usp=sharing)
+[Бизнес-кейс проекта](https://docs.google.com/document/d/126-G7mKu1y6ukUc1HiBj4kiby6OkRc-W6-CKmhtHIK0/edit?usp=sharing)
+[Реестр прогресса](https://docs.google.com/spreadsheets/d/1w77rZGuDtrVNSSFpj-R6R8vt7_RGLSZG87DO4TLjWGc/edit?usp=sharing)
+[Реестр рисков, проблем, изменений](https://docs.google.com/spreadsheets/d/11TLct7mbhcNYPm874NCystHvbhtqXNz_UXjZAhT-9oI/edit?usp=sharing)
+[Документ «Здоровье проекта»](https://docs.google.com/spreadsheets/d/1p_F0mIYcIMiFmeQbmiYmsn6K0k5xw8wgyVPRzl0hR9I/edit?usp=sharing)
+
+## A05 Определить команду
+см. [Резюме](https://drive.google.com/file/d/1uxbf7D-OwRmtTHd6U4IK_858QqlEVjwu/view?usp=sharing)
+
+## A06 Планирование проекта
+
+
+## A07 Определить внешних исполнителей (если в проекте есть внешние исполнители)
+Отсутствуют.
+
+## A08. Провести аудит подготовки
+
