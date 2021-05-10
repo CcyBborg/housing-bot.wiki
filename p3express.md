@@ -21,11 +21,13 @@ GitHub Wiki
 ### 2. Основные документы:
 [Резюме](https://drive.google.com/file/d/1uxbf7D-OwRmtTHd6U4IK_858QqlEVjwu/view?usp=sharing)
 
+[Реестр рисков, проблем, изменений](https://docs.google.com/spreadsheets/d/11TLct7mbhcNYPm874NCystHvbhtqXNz_UXjZAhT-9oI/edit?usp=sharing)
+
+Документы ниже не заполнялись.
+
 [Бизнес-кейс проекта](https://docs.google.com/document/d/126-G7mKu1y6ukUc1HiBj4kiby6OkRc-W6-CKmhtHIK0/edit?usp=sharing)
 
 [Реестр прогресса](https://docs.google.com/spreadsheets/d/1w77rZGuDtrVNSSFpj-R6R8vt7_RGLSZG87DO4TLjWGc/edit?usp=sharing)
-
-[Реестр рисков, проблем, изменений](https://docs.google.com/spreadsheets/d/11TLct7mbhcNYPm874NCystHvbhtqXNz_UXjZAhT-9oI/edit?usp=sharing)
 
 [Документ «Здоровье проекта»](https://docs.google.com/spreadsheets/d/1p_F0mIYcIMiFmeQbmiYmsn6K0k5xw8wgyVPRzl0hR9I/edit?usp=sharing)
 
